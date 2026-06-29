@@ -27,7 +27,7 @@ function wait(delay) {
 }
 
 btn.addEventListener("click", async() => {
-	const text = document.qyerySelector("#text");
+	const text = document.querySelector("#text");
 	const delay = Number(document.querySelector("#delay"));
 
 	await wait(delay);
